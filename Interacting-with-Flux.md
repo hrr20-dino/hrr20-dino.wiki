@@ -1,4 +1,12 @@
-See [the flux documentation](https://facebook.github.io/flux/docs/overview.html#content) for more information.
+**Note**: You can use mock data by instantiating the imported data store with an options object that contains `{ mock: true }`.  Otherwise you're working with live data from Express and Postgres.  For example:
+
+```JavaScript
+import UserStore from '../../flux/stores/user-store';
+
+// use UserStore for live data or...
+const mockUserStore = UserStore({ mock: true });
+```
+
 ## Pulling data:
 * import the store you need from client/app/flux/stores, currently `TaskStore`, `RoutineStore` or `UserStore`
 * use a getter, currently `getTasks()`, `getRoutines()` or `getUsers()`
@@ -98,3 +106,5 @@ Returns the currently logged in user;
 Get task data, by default the 10 most recently updated  if `queryObject` is omitted.
 ### `RoutineStore.getRoutines(queryObject)`
 Get task data, by default the 10 most recently updated  if `queryObject` is omitted.
+
+See [the flux documentation](https://facebook.github.io/flux/docs/overview.html#content) for more information.
