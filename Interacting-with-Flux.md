@@ -3,7 +3,7 @@
 ```JavaScript
 import UserStore from '../../flux/stores/user-store';
 
-UserStore.useMockData();;
+UserStore.useMockData();
 ```
 
 ## Pulling data:
