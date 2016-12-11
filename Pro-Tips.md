@@ -4,7 +4,7 @@
 
 When iterating through an array and displaying each item in React, use `map` and not `forEach`:
 
-```
+```JavaScript
 render() {
     return (
       <div>
