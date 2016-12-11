@@ -1,6 +1,6 @@
 Welcome to the hrr20-dino wiki!
 
-[Interacting with Dino's Flux](https://github.com/hrr20-dino/hrr20-dino/wiki/Flux-implementation)
+[Interacting with Dino's Flux](https://github.com/hrr20-dino/hrr20-dino/wiki/Interacting-with-Flux)
 
 Database schemas
 
