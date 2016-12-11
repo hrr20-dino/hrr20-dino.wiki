@@ -1,5 +1,6 @@
-# Interacting with Flux:
-## Pulling information:
+# Interacting with Flux
+See [the flux documentation](https://facebook.github.io/flux/docs/overview.html#content) for more information.
+## Pulling data:
 * import the store you need from client/app/flux/stores, currently `TaskStore`, `RoutineStore` or `UserStore`
 * use a getter, currently `getTasks()`, `getRoutines()` or `getUsers()`
   * pass in an optional params object, like: `{ id: 1234 }` or `{ name: 'fred' }`
@@ -25,3 +26,23 @@
   }
 ```
 
+## Adding, updating and removing records
+* import the actions you need from client/app/flux/actions, currently `TaskActions`, `RoutineActions` or `UserActions`
+* trigger an action like this, using a click handler as an example:
+
+```JavaScript
+  myAddTaskHandler(data) {
+    TaskActions.addTask({
+      name: data.name,
+      description: data.description
+    });
+  }
+```
+
+See the [schemas](https://github.com/hrr20-dino/hrr20-dino/wiki/Database-schemas) for the individual parameters expected for routines, tasks and users.  The signature for each function is:
+
+* `.add<Thing>` ex: `addTask(data)`
+* `.update<Thing>` ex: `updateUser(id, newData)`
+* `.remove<Thing>` ex: `removeThing(id)`
+
+These actions will most likely trigger an update in their respective store, so any listeners will go off when these actions finish.
