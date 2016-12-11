@@ -1,6 +1,6 @@
 Welcome to the hrr20-dino wiki!
 
-Flux implentation
+[Flux implentation](https://github.com/hrr20-dino/hrr20-dino/wiki/Flux-implementation)
 
 Database schemas
 
