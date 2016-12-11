@@ -1,4 +1,3 @@
-# Interacting with Flux
 See [the flux documentation](https://facebook.github.io/flux/docs/overview.html#content) for more information.
 ## Pulling data:
 * import the store you need from client/app/flux/stores, currently `TaskStore`, `RoutineStore` or `UserStore`
