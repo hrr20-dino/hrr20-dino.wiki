@@ -4,6 +4,7 @@ See [the flux documentation](https://facebook.github.io/flux/docs/overview.html#
 * import the store you need from client/app/flux/stores, currently `TaskStore`, `RoutineStore` or `UserStore`
 * use a getter, currently `getTasks()`, `getRoutines()` or `getUsers()`
   * pass in an optional params object, like: `{ id: 1234 }` or `{ name: 'fred' }`
+* get your initial data 
 * add an event listener to the React component's `componentDidMount()` method along with a callback function if you want to pull data whenever the store updates:
 
 ```JavaScript
@@ -12,9 +13,13 @@ See [the flux documentation](https://facebook.github.io/flux/docs/overview.html#
   }
   
   onChange() {
-    this.setState({
-      routines: RoutineStore.getRoutines()
-    });
+    RoutineStore
+      .getRoutines()
+      .then((routines) => {
+        this.setState({
+          routines: routines
+        });
+      });
   }
 ```
 
@@ -23,6 +28,25 @@ See [the flux documentation](https://facebook.github.io/flux/docs/overview.html#
 ```JavaScript
   componentWillUnmount() {
     RoutineStore.removeChangeListener(this.onChange);
+  }
+```
+* to get the initial data you can do pretty much the same thing as the `onChange` invocation above, but in the constructor after initializing the class instance's state variable:
+
+```JavaScript
+  constructor() {
+    super(props);
+
+    this.state = {
+      routines: []
+    };
+
+    RoutineStore
+      .getRoutines()
+      .then((routines) => {
+        this.setState({
+          routines: routines
+        });
+      });
   }
 ```
 
