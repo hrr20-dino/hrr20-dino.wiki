@@ -4,4 +4,4 @@ Welcome to the hrr20-dino wiki!
 
 Database schemas
 
-Server API
+[Server API](https://github.com/hrr20-dino/hrr20-dino/wiki/_new)
