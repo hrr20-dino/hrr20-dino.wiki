@@ -87,3 +87,15 @@ RoutineActions.removeRoutine({ id: 1234 })
 ```
 
 These actions will most likely trigger an update in their respective store, so any listeners will go off when these actions finish.
+
+## API Reference
+
+## Stores
+### `UserStore.getUsers(queryObject)`
+Get user data, by default the 10 most recently updated  if `queryObject` is omitted.
+### `UserStore.getCurrentUser()`
+Returns the currently logged in user;
+### `TaskStore.getTasks(queryObject)`
+Get task data, by default the 10 most recently updated  if `queryObject` is omitted.
+### `RoutineStore.getRoutines(queryObject)`
+Get task data, by default the 10 most recently updated  if `queryObject` is omitted.
