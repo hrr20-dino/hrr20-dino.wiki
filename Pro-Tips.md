@@ -1,8 +1,6 @@
 ## Pro-tips
 
-* When iterating through an array and displaying each item in a JSX component, do something like the following:
-
-When iterating through an array and displaying each item in React, use `map` and not `forEach`:
+* When iterating through an array and displaying each item in React, use `map` and not `forEach`:
 
 ```JavaScript
   render() {
