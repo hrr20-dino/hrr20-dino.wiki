@@ -3,8 +3,7 @@
 ```JavaScript
 import UserStore from '../../flux/stores/user-store';
 
-// use UserStore for live data or...
-const mockUserStore = UserStore({ mock: true });
+UserStore.useMockData();;
 ```
 
 ## Pulling data:
