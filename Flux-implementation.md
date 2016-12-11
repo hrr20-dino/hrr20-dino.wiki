@@ -41,8 +41,8 @@ See [the flux documentation](https://facebook.github.io/flux/docs/overview.html#
 
 See the [schemas](https://github.com/hrr20-dino/hrr20-dino/wiki/Database-schemas) for the individual parameters expected for routines, tasks and users.  The signature for each function is:
 
-* `.add<Thing>` ex: `addTask(data)`
-* `.update<Thing>` ex: `updateUser(id, newData)`
-* `.remove<Thing>` ex: `removeThing(id)`
+* `.add<Thing>` ex: `TaskActions.addTask(data)`
+* `.update<Thing>` ex: `UserActions.updateUser(id, newData)`
+* `.remove<Thing>` ex: `RoutineActions.removeRoutine(id)`
 
 These actions will most likely trigger an update in their respective store, so any listeners will go off when these actions finish.
