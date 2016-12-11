@@ -77,7 +77,7 @@ TaskActions.addTask({
 ```JavaScript
 UserActions.updateUser({
   id: 1234, 
-  { name: 'Richard' }
+  data: { name: 'Richard' }
 })
 ```
 
