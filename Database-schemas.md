@@ -16,7 +16,7 @@ start_time  - TIME
 end_time    - TIME    
 repeat      - JSON   
 completed   - BOOLEAN    
-userId      - INTEGER
+userId      - INTEGER  : foreign key -> users(id)
 
 **tasks table**
 
@@ -24,7 +24,7 @@ id          - INTEGER
 name        - STRING   
 description - TEXT    
 completed   - BOOLEAN  
-routineId   - INTEGER
+routineId   - INTEGER : foreign key -> routines(id)
 
 
 **histories table**
@@ -32,5 +32,5 @@ routineId   - INTEGER
 id        - INTEGER      
 date      - DATE   
 completed - BOOLEAN    
-userId    - INTEGER  
-routineId - INTEGER
+userId    - INTEGER : foreign key -> users(id) 
+routineId - INTEGER : foreign key -> users(id)
