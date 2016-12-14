@@ -54,15 +54,7 @@ The avatar property is meant to be the url to an image.
 </table>
 
  The repeat property has a type of JSON and takes the form
-`{`
-    `Monday: BOOLEAN, `
-    `Tuesday: BOOLEAN, `
-    `Wednesday: BOOLEAN, `
-    `Thursday: BOOLEAN, `
-    `Friday: BOOLEAN, `
-    `Saturday: BOOLEAN, `
-    `Sunday: BOOLEAN`
-`}`
+`{``Monday: BOOLEAN, ``Tuesday: BOOLEAN, ``Wednesday: BOOLEAN, ``Thursday: BOOLEAN, ``Friday: BOOLEAN, ``Saturday: BOOLEAN, ``Sunday: BOOLEAN``}`
 
 
 
