@@ -19,6 +19,8 @@
   </tr>
 </table>
 
+The avatar property is meant to be the url to an image.
+
 **routines table**
 
 <style type="text/css">
@@ -50,6 +52,19 @@
     <td class="tg-2cdi">INTEGER</td>
   </tr>
 </table>
+
+ The repeat property has a type of JSON and takes the form
+`{`
+    `Monday: BOOLEAN, `
+    `Tuesday: BOOLEAN, `
+    `Wednesday: BOOLEAN, `
+    `Thursday: BOOLEAN, `
+    `Friday: BOOLEAN, `
+    `Saturday: BOOLEAN, `
+    `Sunday: BOOLEAN`
+`}`
+
+
 
 **tasks table**
 
