@@ -1,4 +1,4 @@
-Here are my ideas for routes and the type of http verbs associated with each:
+
 
 ```
 /users	
